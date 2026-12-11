@@ -1,57 +1,57 @@
-# 🚀 3D Developer Portfolio Website (React + TypeScript + Three.js)
+# Ripul Deka (`ryu</>`) — Developer Portfolio
 
-[![3D portfolio preview (click to watch video)](./Screenshot_2026-04-08_22-10-00.png)](./video.mp4)
+Personal portfolio website for **Ripul Deka** (**Ryu** / `ryu</>`), an AI & Machine Learning student (pursuing BCA in Artificial Intelligence & Machine Learning) and software developer from **Assam, India**.
 
-A modern, high-performance **3D developer portfolio website** built with **React**, **TypeScript**, **Three.js**, **GSAP**, and **WebGL**.
-
-If you’re a developer looking for a **portfolio template** that feels premium, interactive, and memorable—this repo is for you.
-
-> Live preview: https://www.redoyanulhaque.me/
+> *“I don’t just write code. I build ideas into reality.”*
 
 ---
 
-## ✨ Highlights
+## About
 
-- **3D / WebGL experience** powered by **Three.js**
-- Smooth animations with **GSAP**
-- Modern **React + TypeScript** codebase
-- Fast, responsive UI (desktop + mobile)
-- Designed for developers, engineers, programmers, and creators
+I enjoy building intelligent applications, exploring AI technologies, and developing modern web experiences. My interests span **Artificial Intelligence**, **Full-Stack Development**, **Automation**, and **Robotics**. From developing AI-powered desktop assistants to exploring intelligent robotics, I believe in learning by building.
 
 ---
 
-## 🧰 Tech Stack
+## Features
 
-- **React**
-- **TypeScript**
-- **Three.js / WebGL**
-- **GSAP**
-- **HTML / CSS / JavaScript**
+- **Interactive 3D Hero Scene** — WebGL character and lighting powered by Three.js and React Three Fiber
+- **Smooth Motion & Scroll** — Choreographed animations with GSAP ScrollTrigger and Lenis smooth scrolling
+- **Project Showcase** — Featured works and dedicated `/myworks` gallery
+- **Interactive `/play` Arena** — Built-in chess engine (`chess.js` + WASM engine) and portfolio AI chat assistant
+- **Responsive Design** — Tailored layouts for desktop and mobile viewports
 
 ---
 
-## 🚀 Getting Started
+## Tech Stack
 
-### 1) Clone
+- **Frontend:** React, TypeScript, Vite, React Router
+- **3D & Animation:** Three.js, `@react-three/fiber`, `@react-three/drei`, `@react-three/postprocessing`, GSAP, Lenis
+- **Serverless / Edge Chat API:** Vercel (`api/chat.js`) & Cloudflare Workers / Pages (`functions/api/chat.js`, `worker/index.js`)
+
+---
+
+## Getting Started
+
+### 1. Clone the repository
 
 ```bash
-git clone https://github.com/red1-for-hek/portfolio-website.git
+git clone https://github.com/ryu6x/portfolio-website.git
 cd portfolio-website
 ```
 
-### 2) Install
+### 2. Install dependencies
 
 ```bash
 npm install
 ```
 
-### 3) Run locally
+### 3. Run locally
 
 ```bash
 npm run dev
 ```
 
-### 4) Build
+### 4. Build for production
 
 ```bash
 npm run build
@@ -59,50 +59,9 @@ npm run build
 
 ---
 
-## 🧩 Customize (Quick Guide)
+## Deployment (Vercel or Cloudflare)
 
-Typical things you’ll want to update:
-
-- **Your name + hero section text**
-- **Projects list**
-- **Social links** (GitHub, LinkedIn, email)
-- **SEO meta title/description**
-
----
-
-## ⭐ Support
-
-If you found this useful:
-
-- Please **star** the repository (it helps a lot)
-- Share it with a friend who needs a portfolio template
-- Sponsor via the **Sponsor** button on GitHub (if available in your region)
-
----
-
-## 🤝 Connect
-
-- LinkedIn: https://www.linkedin.com/in/red1-for-hek/
-
----
-
-## 🏷️ Recommended GitHub Topics (add in repo settings)
-
-Add these topics to improve GitHub search visibility:
-
-`portfolio` `developer-portfolio` `portfolio-website` `portfolio-template` `3d-portfolio` `react` `typescript` `threejs` `webgl` `gsap` `frontend` `vite`
-
----
-
-## 🪪 License
-
-This project is open source and available under the **MIT License**. See [LICENSE](LICENSE).
-
----
-
-## ☁️ Deployment (Vercel or Cloudflare)
-
-The same repo deploys to either host with no code changes.
+This repository supports deployment on either Vercel or Cloudflare without code changes:
 
 | | Vercel | Cloudflare |
 |---|---|---|
@@ -114,4 +73,16 @@ The same repo deploys to either host with no code changes.
 | SPA routing | `vercel.json` rewrites | `wrangler.jsonc` (`not_found_handling`) |
 | Env variable | `GROQ_API_KEY` | `GROQ_API_KEY` (add as a **Secret** under Settings → Variables and Secrets) |
 
-If you change the chat logic or the headers, update both files so the two hosts stay in sync.
+---
+
+## Contact
+
+- **Email:** ripuldeka814@gmail.com
+- **GitHub:** [github.com/ryu6x](https://github.com/ryu6x)
+- **Location:** Assam, India
+
+---
+
+## License
+
+Available under the **MIT License**. See [LICENSE](LICENSE).
