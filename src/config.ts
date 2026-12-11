@@ -7,7 +7,7 @@ export const config = {
         description: "AI & Full-Stack Developer building intelligent systems and modern web applications. Passionate about machine learning, deep learning, and creating next-gen autonomous agents."
     },
     social: {
-        github: "red1-for-hek",
+        github: "ryu6x",
         email: "ripuldeka814@gmail.com",
         location: "India"
     },
@@ -168,11 +168,11 @@ export const config = {
     ],
     contact: {
         email: "ripuldeka814@gmail.com",
-        github: "https://github.com/red1-for-hek",
-        linkedin: "https://linkedin.com/in/red1-for-hek",
-        twitter: "https://x.com/red_1_ul",
-        facebook: "https://www.facebook.com/redoyanulhaque.hacker.official",
-        instagram: "https://www.instagram.com/red_1_ul"
+        github: "https://github.com/ryu6x",
+        linkedin: "https://www.linkedin.com/in/Ripul-Deka",
+        twitter: "https://x.com/ryucodess",
+        facebook: "https://www.facebook.com/share/1AG2UJuTtV/?mibextid=wwXIfr",
+        instagram: "https://www.instagram.com/ryu.x6"
     },
     skills: {
         develop: {

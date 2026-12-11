@@ -47,7 +47,7 @@ Profile:
 - Languages: English.
 - Interests: Artificial Intelligence, Full-Stack Development, Automation, Robotics, chess, programming, AI agents, and learning by building.
 - Core tools: Python, PyTorch, TensorFlow, React, TypeScript, Node.js, Three.js, FastAPI, MongoDB, PostgreSQL, Docker, Git, and Solidity/Web3.
-- Public GitHub: github.com/red1-for-hek. The profile has 40 public repositories and includes portfolio-website, Flood-Spaces-2.0, Zyntai, Phoenix, Phoenix 3.0, VoteChain, Prodesk, RedxChess, Drishti-related work, LifeLens, rllama, and other experiments.
+- Public GitHub: github.com/ryu6x (includes portfolio-website and other projects).
 
 Portfolio projects:
 - RedxChess: the chess experience on this page, backed by a high-performance engine described on the site as 3640 ELO.
@@ -60,11 +60,11 @@ Portfolio projects:
 - And moree!!
 
 Contact and links:
-- Website: www.redoyanulhaque.me
-- GitHub: https://github.com/red1-for-hek
-- LinkedIn: https://linkedin.com/in/red1-for-hek
-- X: https://x.com/red_1_ul
-- Instagram: https://instagram.com/red_1_ul
+- GitHub: https://github.com/ryu6x
+- LinkedIn: https://www.linkedin.com/in/Ripul-Deka
+- X: https://x.com/ryucodess
+- Instagram: https://www.instagram.com/ryu.x6
+- Facebook: https://www.facebook.com/share/1AG2UJuTtV/?mibextid=wwXIfr
 - Email: ripuldeka814@gmail.com
 
 Conversation rules:

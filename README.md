@@ -79,6 +79,10 @@ This repository supports deployment on either Vercel or Cloudflare without code 
 
 - **Email:** ripuldeka814@gmail.com
 - **GitHub:** [github.com/ryu6x](https://github.com/ryu6x)
+- **LinkedIn:** [linkedin.com/in/Ripul-Deka](https://www.linkedin.com/in/Ripul-Deka)
+- **X (Twitter):** [x.com/ryucodess](https://x.com/ryucodess)
+- **Instagram:** [instagram.com/ryu.x6](https://www.instagram.com/ryu.x6)
+- **Facebook:** [facebook.com](https://www.facebook.com/share/1AG2UJuTtV/?mibextid=wwXIfr)
 - **Location:** Assam, India
 
 ---
